@@ -29,7 +29,6 @@ The project follows these main steps:
 11. Voting ensemble
 12. Stacking ensemble
 13. Final prediction generation
-14. Kaggle submission
 
 ## Models Used
 
@@ -171,4 +170,4 @@ Possible improvements to the project include:
 
 ## Author
 
-Developed as a machine learning regression project for practicing data preprocessing, model training, hyperparameter tuning, and ensemble learning.
+Developed by Prakhar Naudiyal as part of a machine learning portfolio to demonstrate regression modeling, feature engineering, hyperparameter optimization, and ensemble learning using Python and scikit-learn.
